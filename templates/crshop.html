@@ -1,0 +1,279 @@
+<!doctype html>  
+<html lang="en">  
+<head>  
+<meta charset="utf-8">  
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">  
+<meta name="theme-color" content="#0b0c0a">  
+<title>NAZMUL Pay System — NAZMUL Glory Pro </title>  
+<link rel="preconnect" href="https://fonts.googleapis.com">  
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  
+<style>  
+:root{color-scheme:dark;--bg:#0b0c0a;--panel:#171815;--panel2:#11120f;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--text:#f5f2eb;--dim:#aaa99f;--muted:#77796f;--gold:#d8cfbc;--green:#44d49a;--red:#f17c7c;--binance:#f0b90b}  
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif}body{min-height:100vh;background:radial-gradient(ellipse at 50% -18%,rgba(216,207,188,.075),transparent 48%),var(--bg);padding:0 16px 48px}.top{height:64px;max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:14px}.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.04em}.brand-mark{width:35px;height:35px;display:grid;place-items:center;border:1px solid rgba(216,207,188,.25);border-radius:10px;background:#151611;overflow:hidden;padding:2px;} .brand-mark img{width:100%;height:100%;object-fit:contain;} .back{color:var(--dim);font-size:12px;text-decoration:none;padding:9px 12px;border:1px solid var(--line);border-radius:9px}.back:hover{color:var(--text);border-color:var(--line2)}.wrap{width:min(100%,860px);margin:34px auto}.eyebrow{font:700 10px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.045em;margin:8px 0 7px;font-weight:850}.intro{margin:0;color:var(--dim);font-size:13px;line-height:1.65}.pay-head{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 18px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#191a16,#11120f)}.pay-brand{display:flex;align-items:center;gap:12px}.binance-logo{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(240,185,11,.28);border-radius:11px;background:rgba(240,185,11,.08)}.binance-logo svg{width:25px;height:25px;display:block}.pay-name{font-size:13px;font-weight:900;letter-spacing:.06em}.pay-sub{font-size:10px;color:var(--muted);margin-top:3px}.secure{font-size:10px;color:var(--green);display:flex;align-items:center;gap:6px}.section-title{font-size:13px;font-weight:850;margin:25px 0 11px}.packages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.package{position:relative;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:19px;border-radius:15px;border:1px solid var(--line2);background:linear-gradient(145deg,#191a17,#11120f);color:var(--text);cursor:pointer;min-height:178px;transition:border-color .18s,transform .18s,background .18s,box-shadow .18s}.package:hover{transform:translateY(-2px);border-color:rgba(216,207,188,.42)}.package.selected{border-color:var(--gold);background:linear-gradient(145deg,#24241e,#151611);box-shadow:inset 0 0 0 1px rgba(216,207,188,.08),0 12px 30px rgba(0,0,0,.18)}.package .badge{font:800 9px 'JetBrains Mono',monospace;letter-spacing:.11em;color:var(--muted)}.package .name{font-size:17px;font-weight:900;margin-top:17px}.package .credits{font:800 29px 'JetBrains Mono',monospace;letter-spacing:-.06em;margin-top:8px}.package .credits small{font:600 11px Inter,sans-serif;color:var(--dim);letter-spacing:0}.package .price{font:700 12px 'JetBrains Mono',monospace;color:var(--gold);margin-top:auto;padding-top:12px}.package .check{position:absolute;right:15px;top:15px;color:var(--gold);opacity:0;transform:scale(.8);transition:.18s}.package.selected .check{opacity:1;transform:scale(1)}.package:focus-visible,.action:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}.step{padding:12px;border:1px solid var(--line);border-radius:11px;background:#11120f;display:flex;gap:9px;align-items:flex-start}.step b{font:700 10px 'JetBrains Mono',monospace;color:var(--gold);padding-top:1px}.step span{font-size:10px;color:var(--dim);line-height:1.5}.card{margin-top:14px;padding:19px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#191a17,#11120f)}.card-title{font-size:13px;font-weight:850;margin:0 0 13px;display:flex;align-items:center;gap:8px}.card-title i{color:var(--gold)}.checkout-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.amount-box{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;min-width:200px;padding:11px 13px;background:#0b0c0a;border:1px solid var(--line2);border-radius:10px}.amount-label{font-size:10px;color:var(--muted)}.amount-value{font:800 14px 'JetBrains Mono',monospace;color:var(--text);margin-top:4px}.action{border:1px solid var(--line2);border-radius:10px;padding:11px 14px;background:#23241f;color:var(--text);font-size:11px;font-weight:850;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .17s,border-color .17s,background .17s}.action:hover:not(:disabled){transform:translateY(-1px);border-color:var(--gold)}.action.primary{background:#e9e3d6;color:#171811;border-color:#e9e3d6}.action.primary:hover:not(:disabled){background:#fffaf0}.action:disabled{opacity:.45;cursor:not-allowed}.field{display:grid;gap:7px;margin-top:14px}.field label{font-size:10px;font-weight:800;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}.field input{width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line2);background:#0b0c0a;color:var(--text);font:500 13px Inter,sans-serif;outline:none}.field input:focus{border-color:var(--gold)}.help{font-size:10px;color:var(--muted);line-height:1.55}.verify{width:100%;margin-top:15px}.result{display:none;margin-top:13px;border-radius:10px;padding:12px 13px;font-size:11px;line-height:1.6;border:1px solid var(--line)}.result.show{display:block}.result.info{background:rgba(110,160,220,.08);border-color:rgba(110,160,220,.25);color:#b8d1ed}.result.ok{background:rgba(68,212,154,.08);border-color:rgba(68,212,154,.25);color:#80e7b8}.result.err{background:rgba(241,124,124,.08);border-color:rgba(241,124,124,.25);color:#f3aaaa}.note{font-size:10px;color:var(--muted);line-height:1.7;margin:0}.foot{margin-top:18px;text-align:center;font-size:9px;color:#5e6058;line-height:1.6}.hidden{display:none!important}@media(max-width:620px){body{padding:0 12px 32px}.top{height:58px}.wrap{margin:24px auto}.packages{gap:8px}.package{padding:14px;min-height:160px}.package .name{font-size:15px}.package .credits{font-size:25px}.steps{grid-template-columns:1fr}.step{padding:10px}.pay-head{padding:14px}.secure{font-size:9px}.card{padding:15px}.checkout-row .action{flex:1}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}  
+
+/* MFS CSS Updated (Full Box Image) */
+.manual-methods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+
+.method{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid var(--line2);
+  background:#11120f;
+  border-radius:14px;
+  cursor:pointer;
+  transition:border-color .18s, transform .18s;
+  width:100%;
+  aspect-ratio:1/1;
+  overflow:hidden; /* Eta dile image box er baire jabe na */
+  padding:0; /* Padding 0 kora hoyeche jate image full box jure thake */
+}
+
+.method:hover{transform:translateY(-2px);}
+.method.active{border-color:var(--gold); box-shadow: 0 0 0 1px var(--gold);}
+
+.method-img{
+  width:100%; 
+  height:100%; 
+  object-fit:cover; /* cover dile box er sob jayga jure fit hobe */
+  display:block;
+}
+
+.manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.manual-grid .field{min-width:0}.event-banner{display:none;padding:13px 15px;border:1px solid rgba(240,185,11,.28);border-radius:12px;background:rgba(240,185,11,.07);margin-top:13px}.event-banner.active{display:block}.event-title{font-weight:850;color:#f0c24b;font-size:12px}.event-countdown{font:800 13px 'JetBrains Mono',monospace;color:var(--text);margin-top:5px}.status-line{margin-top:12px;font-size:11px;color:var(--dim);line-height:1.6}.proof-preview{display:none;max-height:150px;max-width:100%;object-fit:contain;border-radius:9px;border:1px solid var(--line);margin-top:8px}.manual-result{display:none;margin-top:12px;padding:11px;border:1px solid var(--line);border-radius:10px;font-size:11px;line-height:1.6}.manual-result.show{display:block}.manual-result.ok{color:#80e7b8;border-color:rgba(68,212,154,.3)}.manual-result.err{color:#f3aaaa;border-color:rgba(241,124,124,.3)}
+
+/* Mobile Responsive Tweaks for MFS */
+@media(max-width:620px){
+  .manual-grid{grid-template-columns:1fr}
+  .manual-methods{gap:8px} 
+}
+</style>  
+</head>  
+<body>  
+<header class="top">
+  <a class="brand" href="/dashboard">
+    <span class="brand-mark"><img src="assets/kntpay.png" alt="KNT Pay Logo"></span>
+    <span>KNT <span style="color:var(--gold)">PAY</span></span>
+  </a>
+  <a class="back" href="/dashboard"><i class="fa-solid fa-arrow-left"></i> Dashboard</a>
+</header>  
+<main class="wrap">  
+  <div class="eyebrow">NAZMUL Wallet · Secure credit top-up</div>  
+  <h1>Buy Credits</h1>  
+  <p class="intro">Choose an amount-specific Binance Pay link. Your payment is detected from your Binance Pay history and credits are added automatically after the next server check (usually about 30–60 seconds). Minimum deposit: 1 USDT. Only one active session is allowed per exact amount.</p>    
+    
+  <!-- Newly Added Box Starts Here -->
+  <section class="pay-head" aria-label="Pricing Information">
+    <div class="pay-brand">
+      <span class="binance-logo" aria-hidden="true" style="border-color:rgba(216,207,188,.28);background:rgba(216,207,188,.08);">
+        <i class="fa-solid fa-gem" style="color:var(--gold); font-size:20px;"></i>
+      </span>  
+      <div>
+        <div class="pay-name" style="font-size:14px;">0.60$ = 4cr / 4 Glory Bots</div>
+        <div class="pay-sub" style="font-size:12px; margin-top:5px; color:var(--gold); font-weight:600;">60৳ = 4cr / 4 Glory Bots</div>
+      </div>  
+    </div>  
+  </section>
+  <!-- Newly Added Box Ends Here -->
+
+  <section class="pay-head" aria-label="Personal Binance Pay">  
+    <div class="pay-brand">  
+      <span class="binance-logo" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#F0B90B" d="m7.068 12-2.03 2.03L3.003 12l2.03-2.03zm4.935-4.935 3.482 3.483 2.03-2.03L12.003 3 6.485 8.518zm6.964 2.905L16.937 12l2.03 2.03L21 12l-2.033-2.03zm-6.964 6.965L8.52 13.452l-2.03 2.03L12.003 21l5.512-5.518-2.03-2.03zm0-2.905 2.03-2.03-2.03-2.03L9.967 12z"/></svg></span>  
+      <div><div class="pay-name">BINANCE PAY · AUTO SYSTEM</div><div class="pay-sub">Read-only transaction monitoring · No merchant account</div></div>  
+    </div>  
+    <div class="secure"><i class="fa-solid fa-shield-check"></i> Auto credit</div>  
+  </section>  
+  <section class="event-banner" id="event-banner"><div class="event-title" id="event-title">Limited-time offer</div><div class="help" id="event-bonus"></div><div class="event-countdown" id="event-countdown"></div></section>    
+  <h2 class="section-title">Select a USDT package</h2>  
+  <section class="packages" id="packages" aria-label="Credit packages"><div class="empty">Loading packages…</div></section>  
+  <section class="card">  
+    <h2 class="card-title"><i class="fa-solid fa-arrow-up-right-from-square"></i>Binance Pay checkout</h2>  
+    <div class="checkout-row">  
+      <div class="amount-box"><div><div class="amount-label">Selected amount</div><div class="amount-value" id="selected-amount">— USDT</div></div><div style="text-align:right"><div class="amount-label">Credits on payment</div><div class="amount-value" id="selected-credits">— CR</div></div></div>  
+      <button class="action primary" type="button" id="pay-link-btn" disabled><i class="fa-solid fa-arrow-up-right-from-square"></i> Create payment session</button>  
+    </div>  
+    <p class="help" id="checkout-help" style="margin-top:9px">Loading Personal Binance Pay settings…</p>  
+    <div class="status-line" id="auto-status" role="status" aria-live="polite"></div>  
+  </section>    
+  
+  <h2 class="section-title">Bangladesh payment methods</h2>  
+  <p class="intro">Minimum deposit ৳60. Pay manually, then submit the sender details, TrxID and screenshot. The proof will be sent to the administrator's Telegram for manual credit approval.</p>  
+  <section class="card">  
+    <div class="manual-methods" id="manual-methods">  
+      <button class="method active" type="button" data-method="bkash">
+        <img src="assets/bkash.png" alt="bKash" class="method-img">
+      </button>
+      <button class="method" type="button" data-method="nagad">
+        <img src="assets/nagad.png" alt="Nagad" class="method-img">
+      </button>
+      <button class="method" type="button" data-method="rocket">
+        <img src="assets/rocket.png" alt="Rocket" class="method-img">
+      </button>
+    </div>  
+    
+    <div class="amount-box" style="margin-top:12px"><div><div class="amount-label">Send payment to</div><div class="amount-value" id="mfs-receiver">Not configured</div></div><button class="action" id="copy-mfs" type="button">Copy</button></div>  
+    <form id="manual-form" enctype="multipart/form-data" autocomplete="off">  
+      <div class="manual-grid">  
+        <div class="field"><label for="mfs-amount">Amount (BDT) · Minimum ৳60</label><input id="mfs-amount" name="amount_bdt" type="number" min="60" step="1" required placeholder="60"></div>  
+        <div class="field"><label for="mfs-sender-name">Sender name</label><input id="mfs-sender-name" name="sender_name" maxlength="80" required placeholder="Name shown in payment app"></div>  
+        <div class="field"><label for="mfs-sender-number">Sender number</label><input id="mfs-sender-number" name="sender_number" maxlength="40" inputmode="tel" required placeholder="01XXXXXXXXX"></div>  
+        <div class="field"><label for="mfs-trx">Transaction ID</label><input id="mfs-trx" name="transaction_id" maxlength="60" required placeholder="Enter exact TrxID"></div>  
+      </div>  
+      <div class="field"><label for="mfs-proof">Original payment image (JPG / PNG / WEBP / HEIC · max 20 MB)</label><input id="mfs-proof" name="screenshot" type="file" accept="image/*" required><span class="help">Original image is uploaded as-is. No resizing or compression is applied.</span><img class="proof-preview" id="proof-preview" alt="Payment image preview"></div>  
+      <button class="action primary verify" id="manual-submit" type="submit"><i class="fa-solid fa-paper-plane"></i> Submit payment proof</button>  
+    </form>  
+    <div class="manual-result" id="manual-result" role="status" aria-live="polite"></div>  
+  </section>  
+  <section class="card"><h2 class="card-title"><i class="fa-solid fa-circle-info"></i> Important</h2><p class="note">Binance auto-credit uses your administrator-configured Personal Binance Pay links and the read-only Pay transaction history API. The site polls Binance periodically, so crediting is usually within 20–40 seconds, not a real-time Binance webhook. A fixed amount can only have one active checkout session at a time to prevent assigning an incoming payment to the wrong user. bKash/Nagad/Rocket deposits are manual and are not credited until admin approval. Never share your Binance password, OTP or recovery phrase.</p></section>  
+  <div class="foot">NAZMUL GLORY PRO · BINANCE PAY & MANUAL BDT TOP-UP</div>  
+</main>  
+
+<!-- Custom Popup Modal -->
+<div id="custom-popup" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.75); z-index:9999; align-items:center; justify-content:center; backdrop-filter: blur(3px);">
+    <div style="background:var(--panel); border:1px solid var(--line2); padding:24px; border-radius:15px; text-align:center; width:300px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        <i class="fa-solid fa-circle-exclamation" style="color:var(--gold); font-size:28px; margin-bottom:12px;"></i>
+        <h3 style="margin:0 0 8px; font-weight:800; color:var(--text); font-size:16px;"> Important Notice </h3>
+        <p style="margin:0 0 20px; color:var(--dim); font-size:12px; line-height:1.8;">
+    শুধুমাত্র Send Money এবং Cash In গ্রহণযোগ্য।
+    <br>
+    Only Send Money and Cash In are accepted.
+</p>
+        <button onclick="document.getElementById('custom-popup').style.display='none'" class="action primary" style="width:100%;">OK</button>
+    </div>
+</div>
+
+<script>  
+'use strict';  
+const packagesRoot=document.getElementById('packages');  
+const payButton=document.getElementById('pay-link-btn');  
+const checkoutHelp=document.getElementById('checkout-help');  
+const autoStatus=document.getElementById('auto-status');  
+const eventBanner=document.getElementById('event-banner');  
+const manualResult=document.getElementById('manual-result');  
+let packages={};let selectedPackage='';let currentIntent='';let mfsConfig={};let selectedMethod='bkash';let eventTimer=null;let statusTimer=null;  
+function showManualResult(type,message){manualResult.className='manual-result show '+type;manualResult.textContent=message;}  
+function selectPackage(id){if(!packages[id])return;selectedPackage=id;packagesRoot.querySelectorAll('[data-package]').forEach(card=>{const yes=card.dataset.package===id;card.classList.toggle('selected',yes);card.setAttribute('aria-pressed',yes?'true':'false');});const p=packages[id];document.getElementById('selected-amount').textContent=p.amount+' USDT';document.getElementById('selected-credits').textContent=p.credits+' CR';payButton.disabled=!p.pay_link_ready;}  
+function renderPackages(list){  
+  packages={};(list||[]).forEach(p=>packages[p.id]=p);  
+  const rows=Object.values(packages);  
+  if(!rows.length){packagesRoot.innerHTML='<div class="empty">No active payment packages are configured.</div>';return;}  
+  packagesRoot.innerHTML=rows.map((p,i)=>`<button type="button" class="package ${i===0?'selected':''}" data-package="${String(p.id).replace(/[^a-z0-9_-]/gi,'')}" aria-pressed="${i===0?'true':'false'}"><i class="fa-solid fa-circle-check check"></i><span class="badge">${escapeHTML(p.badge||'USDT TOP-UP')}</span><span class="name">${escapeHTML(p.name)}</span><span class="credits">${Number(p.credits)} <small>CR</small></span>${Number(p.bonus_credits||0)>0?`<span class="help">Includes +${Number(p.bonus_credits)} event bonus</span>`:''}<span class="price">${escapeHTML(p.amount)} USDT</span></button>`).join('');  
+  selectedPackage=rows[0].id;selectPackage(selectedPackage);  
+}  
+function escapeHTML(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}  
+packagesRoot.addEventListener('click',e=>{const card=e.target.closest('[data-package]');if(card)selectPackage(card.dataset.package);});  
+function updateEvent(ev){if(!ev||!ev.active){eventBanner.classList.remove('active');if(eventTimer)clearInterval(eventTimer);return;}eventBanner.classList.add('active');document.getElementById('event-title').textContent=ev.title||'Limited-time offer';document.getElementById('event-bonus').textContent=`Extra ${Number(ev.bonus_percent||0)}% credits on eligible packages`;let remain=Math.max(0,Number(ev.remaining_seconds||0));const draw=()=>{const d=Math.floor(remain/86400),h=Math.floor(remain%86400/3600),m=Math.floor(remain%3600/60),s=remain%60;document.getElementById('event-countdown').textContent=`ENDS IN  ${d}d ${String(h).padStart(2,'0')}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`;if(remain>0)remain--;else{eventBanner.classList.remove('active');clearInterval(eventTimer);}};draw();if(eventTimer)clearInterval(eventTimer);eventTimer=setInterval(draw,1000);}  
+async function loadPaymentConfig(){  
+  try{const r=await fetch('/api/user/payment/packages',{credentials:'same-origin',cache:'no-store'});const d=await r.json();if(r.status===401){location.href='/';return;}if(!r.ok||!d.ok)throw new Error(d.error||'Payment settings unavailable.');  
+    renderPackages(d.packages||[]);updateEvent(d.event);mfsConfig=d.mfs||{};updateMfsReceiver();  
+    if(!d.payment_ready)checkoutHelp.textContent='Personal Binance Pay auto-credit is not configured yet. Ask admin to set the read-only Binance API key, secret and receiver UID.';  
+    else checkoutHelp.textContent='Select a package, create a checkout session, then pay using that package’s configured Personal Binance Pay link.';  
+    if(!d.manual_payment_ready)document.getElementById('manual-submit').disabled=true;  
+  }catch(e){checkoutHelp.textContent=e.message||'Unable to load payment options.';payButton.disabled=true;}}  
+async function createPaymentSession(){  
+  const p=packages[selectedPackage];if(!p)return;  
+  payButton.disabled=true;payButton.innerHTML='<i class="fa-solid fa-circle-notch fa-spin"></i> Creating session…';  
+  // Open a blank tab immediately to avoid popup blockers after the async request.  
+  const popup=window.open('about:blank','_blank');  
+  try{const r=await fetch('/api/user/payment/create-intent',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({package_id:selectedPackage})});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||'Could not create payment session.');  
+    currentIntent=d.intent_id;autoStatus.textContent=`Payment session started · ${d.amount} USDT · ${d.credits} CR. Waiting for the payment to reach your Binance Pay account…`;  
+    if(popup)popup.location.href=d.pay_link;else{checkoutHelp.innerHTML=`Popup blocked. <a target="_blank" rel="noopener" href="${escapeHTML(d.pay_link)}">Open your Personal Binance Pay link</a>`;}  
+    if(statusTimer)clearInterval(statusTimer);statusTimer=setInterval(checkPaymentStatus,15000);checkPaymentStatus();  
+  }catch(e){if(popup)popup.close();autoStatus.textContent=e.message||'Payment session could not be created.';}  
+  finally{payButton.disabled=!p.pay_link_ready;payButton.innerHTML='<i class="fa-solid fa-arrow-up-right-from-square"></i> Create payment session';}}  
+async function checkPaymentStatus(){if(!currentIntent)return;try{const r=await fetch('/api/user/payment/intent-status?intent_id='+encodeURIComponent(currentIntent),{credentials:'same-origin',cache:'no-store'});const d=await r.json();if(!r.ok||!d.ok)return;if(d.status==='paid'){autoStatus.textContent=`Payment detected · ${d.credits} CR added automatically. New balance: ${d.new_balance} CR. Transaction: ${d.transaction_id}`;clearInterval(statusTimer);currentIntent='';}else if(d.status==='expired'){autoStatus.textContent='This payment session expired. Create a new session to try again.';clearInterval(statusTimer);currentIntent='';}else if(d.status==='needs_review'){autoStatus.textContent=d.message||'Payment needs admin review. Please contact support.';clearInterval(statusTimer);currentIntent='';}else{autoStatus.textContent='Payment session active · awaiting incoming transaction. The server checks Binance Pay periodically.';}}catch(e){}}  
+payButton.addEventListener('click',createPaymentSession);  
+
+function updateMfsReceiver(){const n=String(mfsConfig[selectedMethod]||'').trim();document.getElementById('mfs-receiver').textContent=n||'Not configured by admin';document.getElementById('copy-mfs').disabled=!n;}
+
+document.getElementById('manual-methods').addEventListener('click',e=>{
+  const b=e.target.closest('[data-method]');
+  if(!b)return;
+  selectedMethod=b.dataset.method;
+  document.querySelectorAll('.method').forEach(x=>x.classList.toggle('active',x===b));
+  updateMfsReceiver();
+  
+  // Popup show logic
+  document.getElementById('custom-popup').style.display='flex';
+});
+
+document.getElementById('copy-mfs').addEventListener('click',async()=>{const n=mfsConfig[selectedMethod]||'';try{await navigator.clipboard.writeText(n);showManualResult('ok','Receiver number copied.');}catch(e){showManualResult('err','Could not copy receiver number.');}});
+
+document.getElementById('mfs-proof').addEventListener('change', e => {
+  const f = e.target.files && e.target.files[0];
+  const img = document.getElementById('proof-preview');
+  
+  if (!f) { 
+    img.style.display = 'none'; 
+    return; 
+  }
+  
+  if (!f.type.startsWith('image/')) { 
+    e.target.value = ''; 
+    showManualResult('err', 'Please select a valid image file.'); 
+    img.style.display = 'none'; 
+    return; 
+  }
+  
+  // Maximum size 20MB (20 * 1024 * 1024 = 20971520 bytes)
+  if (f.size > 20971520) { 
+    e.target.value = ''; 
+    showManualResult('err', 'Image must be 20 MB or smaller.'); 
+    img.style.display = 'none'; 
+    return; 
+  }
+  
+  img.src = URL.createObjectURL(f); 
+  img.style.display = 'block';
+});
+
+document.getElementById('manual-form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const amount=Number(document.getElementById('mfs-amount').value);
+  if(amount<60){showManualResult('err','Minimum Bangladesh deposit is ৳60.');return;}
+  const form=new FormData(e.target);
+  form.set('method',selectedMethod);
+  const btn=document.getElementById('manual-submit');
+  btn.disabled=true;
+  btn.textContent='Submitting proof…';
+  try{
+    const r=await fetch('/api/user/payment/manual',{
+      method:'POST',
+      credentials:'same-origin',
+      headers:{'Accept':'application/json'},
+      body:form
+    });
+    const d=await r.json();
+    if(!r.ok||!d.ok)throw new Error(d.error||'Could not submit payment proof.');
+
+    e.target.reset();
+    document.getElementById('proof-preview').style.display='none';
+
+    const telegramUrl=String(d.telegram_url||d.redirect_url||'').trim();
+    if(telegramUrl){
+      showManualResult(
+        'ok',
+        `Payment proof submitted successfully. Request ID: ${d.request_id}. Opening @kntcrbot to connect your request and receive approval updates…`
+      );
+      // The backend creates a unique, single-use Telegram deep link for this payment request.
+      window.setTimeout(()=>window.location.assign(telegramUrl),800);
+    }else{
+      showManualResult(
+        'ok',
+        `Payment proof saved. Request ID: ${d.request_id}. The Telegram link is unavailable right now. Please contact admin at t.me/venzoomod.`
+      );
+    }
+  }catch(err){
+    showManualResult('err',err.message||'Payment proof submission failed.');
+  }finally{
+    btn.disabled=false;
+    btn.innerHTML='<i class="fa-solid fa-paper-plane"></i> Submit payment proof';
+  }
+});
+
+loadPaymentConfig();
+</script>  
+
+</body>  
+</html>
