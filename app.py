@@ -158,7 +158,7 @@ BINANCE_PAY_POLL_INTERVAL = max(20, min(180, int(os.environ.get("BINANCE_PAY_POL
 TELEGRAM_BOT_TOKEN = (
     os.environ.get("TELEGRAM_BOT_TOKEN")
     or os.environ.get("BOT_TOKEN")
-    or "9166678755:AAGsP3LBGJDAF5h6icf_pea6_fIxJWzzfpk"
+    or ""
 ).strip()
 TELEGRAM_BOT_USERNAME = os.environ.get("TELEGRAM_BOT_USERNAME", "").strip().lstrip("@")
 TELEGRAM_ADMIN_URL = os.environ.get("TELEGRAM_ADMIN_URL", "").strip()
